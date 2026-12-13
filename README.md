@@ -1,4 +1,4 @@
-# HomeBase 3 Hub Toolkit
+# HomeBase 3 Hub Telnet
 
 Enable root telnet on a eufy HomeBase 3 (T8030) hub via the vendor's hidden
 diagnostic command (P2P cmd 1247), then pull all files off it. Use only on
