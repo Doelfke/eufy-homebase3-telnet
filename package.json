@@ -1,0 +1,12 @@
+{
+  "name": "homebase3-hub-toolkit",
+  "version": "1.0.0",
+  "description": "Enable root telnet on a eufy HomeBase 3 hub (P2P cmd 1247) and pull files off it",
+  "main": "trigger_telnet.js",
+  "scripts": {
+    "trigger": "node trigger_telnet.js"
+  },
+  "dependencies": {
+    "eufy-security-client": "^4.1.1-1"
+  }
+}
